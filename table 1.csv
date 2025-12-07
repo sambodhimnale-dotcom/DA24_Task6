@@ -1,0 +1,21 @@
+account_id,client_name,account_type,current_balance,open_date,branch_code,account_status,min_balance
+1,Ravi Kumar,Savings,45000.75,10-01-2023,DEL001,Open,100
+2,Priya Sharma,Checking,8950,20-11-2022,MUM002,Open,0
+3,Amit Singh,Fixed Deposit,750000,01-05-2024,BLR003,Open,1000
+4,Sonia Verma,Savings,150.25,15-09-2023,HYD004,Open,100
+5,Vikram Joshi,Checking,2500.4,05-01-2024,KOL005,Suspended,0
+6,Aisha Khan,Fixed Deposit,300000,28-07-2023,DEL001,Open,1000
+7,Gopal Menon,Savings,15000.99,01-03-2022,MUM002,Open,100
+8,Deepa Reddy,Checking,500,18-04-2024,BLR003,Open,0
+9,Kunal Patel,Savings,0,05-02-2023,HYD004,Closed,0
+10,Shreya Das,Checking,15500.54,12-05-2022,KOL005,Open,0
+11,Zoya Ali,Fixed Deposit,120000,10-03-2024,DEL001,Open,1000
+12,Rohan Gupta,Savings,3200.75,29-10-2023,MUM002,Open,100
+13,Anjali Nair,Checking,8800,14-02-2024,BLR003,Open,0
+14,Sachin Iyer,Fixed Deposit,500000,01-08-2022,HYD004,Open,1000
+15,Meera Rao,Savings,250,20-06-2024,KOL005,Open,100
+16,Karan Shah,Checking,120.1,01-04-2023,DEL001,Suspended,0
+17,Neha Varma,Savings,99.99,01-01-2024,MUM002,Open,100
+18,Jatin Bindra,Fixed Deposit,90000,05-12-2023,BLR003,Open,1000
+19,Sanvi Hegde,Checking,15000,16-06-2022,HYD004,Open,0
+20,Arjun Soni,Savings,11000.5,08-03-2023,KOL005,Open,100
